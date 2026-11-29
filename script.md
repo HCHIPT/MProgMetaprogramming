@@ -45,5 +45,4 @@ Greetings, and explaining the core idea of metaprogramming which is writing code
 
 
 ## **7. Summary**
-**Python Runtime vs. C++26 Compile-Time Recap:** Comparing the two approaches side by side: Python's runtime flexibility, mutable objects, and inspection overhead versus C++26's static type safety and compile-time code generation. Summarizing practical guidelines on choosing the simplest mechanism that solves the problem cleanly.
-
+**Python Runtime vs. C++26 Compile-Time Recap:** Comparing the two approaches side by side: Python's runtime flexibility, mutable objects, and inspection overhead versus C++26's static type safety and compile-time code generation. Summarizing practical guidelines on choosing the simplest mechanism that solves the problem cleanly. Presenting two short tasks so viewers can practice both paradigms on their own.
